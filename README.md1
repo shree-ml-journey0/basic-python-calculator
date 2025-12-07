@@ -1,0 +1,34 @@
+# Basic Calculator Using Python
+
+This is a beginner-friendly Python calculator that takes two user inputs and performs basic arithmetic operations.
+
+---
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Safe division (prevents division by zero)
+- Modulus
+- Exponent
+
+---
+
+## Example
+
+**Input:**
+
+Enter first number: 12  
+Enter second number: 4
+
+Results:
+
+Addition: 12 + 4 = 16
+Subtraction: 12 - 4 = 8
+Multiplication: 12 × 4 = 48
+Division: 12 ÷ 4 = 3.0
+Modulus: 12 % 4 = 0
+Exponent: 12 ^ 4 = 20736
+
+Improve README formatting and documentation
+
